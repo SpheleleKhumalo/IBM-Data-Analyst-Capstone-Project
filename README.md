@@ -72,3 +72,6 @@ The project demonstrates practical data analysis skills including:
 - Data visualization 
 - Insight generation 
 - Business-focused reporting
+
+## Acknowledgements 
+This project was completed as part of the **IBM Data Analyst Professional Certificate** program and showcases the practical application of data analysis techniques and tools learned throughout the course.
