@@ -18,3 +18,42 @@ The goal was to analyze real-world datasets, uncover meaningful insights, and pr
 
 ## Repository Structure
 The repository includes project modules covering different stages of the data analysis process, along with the final capstone report.
+
+## Tools and Technologies 
+- Python
+-  Pandas
+-  NumPy
+-  Jupyter Notebook
+-  Matplotlib
+-  Seaborn
+-  SQL
+-  IBM Cognos Analytics
+-  Excel
+
+## Key Activities 
+### 1. Data Collection 
+- Gathered data from various sources. 
+- Imported datasets for analysis. 
+
+### 2. Data Wrangling 
+- Handled missing values. 
+- Removed duplicates. 
+- Standardized data formats. 
+- Prepared data for analysis. 
+
+### 3. Exploratory Data Analysis (EDA) 
+- Examined distributions and relationships. 
+- Generated descriptive statistics. 
+- Identified trends and anomalies. 
+
+### 4. Outlier Detection 
+- Used statistical methods to identify outliers. 
+- Assessed impact on analysis results. 
+
+### 5. Data Visualization 
+- Created charts and dashboards. 
+- Presented findings through visual storytelling. 
+
+### 6. Final Reporting 
+- Summarized key findings and recommendations. 
+- Delivered a professional capstone project report.
